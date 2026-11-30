@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VuforiaUnityInfo version="7.0">
+    <TargetSet version="5.0" toolVersion="2.8.1">
+        <CylinderTarget name="test" version="3.0" targetId="8c207d8d94824b9ea1c90480f80dfc49" sideLength="0.148000" topDiameter="0.086900" bottomDiameter="0.086900" sideImage="test.Body_scaled.jpg"/>
+    </TargetSet>
+</VuforiaUnityInfo>

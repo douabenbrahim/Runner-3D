@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <CylinderTarget name="test" sideLength="0.148000"/>
+  </Tracking>
+</QCARConfig>
